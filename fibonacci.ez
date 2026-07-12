@@ -1,0 +1,16 @@
+# Prints the first N numbers of the Fibonacci sequence.
+
+let count = 10
+let a = 0
+let b = 1
+let i = 0
+
+print "First", count, "Fibonacci numbers:"
+
+while i < count {
+    print a
+    let temp = a
+    let a = b
+    let b = temp + b
+    let i = i + 1
+}
